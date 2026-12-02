@@ -14,12 +14,12 @@ author_profile: true
 # 口頭発表賞・ポスター賞
 
 ## 2026受賞
-1. 10月 情報計算化学生物学会(CBI学会) 2026年大会 ポスター賞・学生発表奨励賞 吉澤竜哉
- - 発表演題：Molecule Generation with Boltz-2: A Case Study on Kinase Inhibitor Design
+1. 10月　情報計算化学生物学会(CBI学会) 2026年大会 ポスター賞・学生発表奨励賞 吉澤竜哉
+ - 発表演題：Can General-Purpose LLMs Edit Molecules Like Medicinal Chemists?
  - 著者：Tatsuya Yoshizawa, Satoru Fujii, Nobuo Cho, Tomohiro Sato, Masateru Ohta, Teruki Honma, Kei Terayama.
 ## 2025受賞
 
-1. 10月 情報計算化学生物学会(CBI学会) 2025年大会 Best Poster Award 吉澤竜哉
+1. 10月　情報計算化学生物学会(CBI学会) 2025年大会 Best Poster Award 吉澤竜哉
   - 発表演題：Molecule Generation with Boltz-2: A Case Study on Kinase Inhibitor Design
   - 著者：吉澤竜哉、佐藤朋広、大田雅照、本間光貴、寺山慧
   - 受賞コメント([リンク](https://www.tsurumi.yokohama-cu.ac.jp/news/20251119yoshizawa.html))
@@ -152,6 +152,10 @@ author_profile: true
 #  口頭発表・ポスター発表
 
 ## 2026
+-　分子生成AIを用いた多目的最適化における報酬統合手法の設計
+  - 〇福島優梨, 吉澤竜哉, 藤井慧, 寺山慧.
+  - 第54回構造活性相関シンポジウム、KP-06、文部科学省研究交流センター、2026年11月12-13日
+    
 - 大規模言語モデルによるクロマトグラフィー精製条件予測
   - 〇平野碧, 村上優貴, 江上倖生, 長展生, 山崎寛人, 隅田真人, 石田祥一, 木幡愛, 金原数, 寺山慧.
   - 第54回構造活性相関シンポジウム、KP-07、文部科学省研究交流センター、2026年11月12-13日
@@ -167,8 +171,12 @@ author_profile: true
 - 脂質分子との共予測による AlphaFold 3膜タンパク質構造予測精度改善手法の提案
   - ◯大枝 弘明, 井上 雅郎, 浴本 亨, 山根 努, 池口 満徳
   - 第54回構造活性相関シンポジウム, KP-01, 文部科学省研究交流センター, 2026/11/12-13
-
-Prediction of Chromatographic Purification Conditions Using Large Language Models
+    
+-　Comparative Analysis of Reward Integration Strategies for Multi-Objective Molecular Generation
+  - 〇福島優梨, 吉澤竜哉, 藤井慧, 寺山慧.
+  - CBI学会2026年大会、P09-24、タワーホール船堀、2026年10月26-29日
+    
+- Prediction of Chromatographic Purification Conditions Using Large Language Models
   - 〇平野碧, 村上優貴, 江上倖生, 長展生, 山崎寛人, 隅田真人, 石田祥一, 木幡愛, 金原数, 寺山慧.
   - CBI学会2026年大会、P02-13、タワーホール船堀、2026年10月26-29日
   
